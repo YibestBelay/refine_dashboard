@@ -27,7 +27,8 @@ export default function Sidebar(): JSX.Element {
           alignItems: "center",
           justifyContent: "center",
           color: "white",
-          fontWeight: 700,
+          fontWeight: 700, 
+          
           
         }}
       >
