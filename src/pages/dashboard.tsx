@@ -25,6 +25,7 @@ export default function Dashboard(): JSX.Element {
         </Col>
 
         <Col xs={24} sm={24} md={8}>
+        
           <Card title="Events Today" bordered={false}>
             <div style={{ fontSize: 24, fontWeight: 700 }}>6</div>
             <div style={{ color: "#6b7280" }}>Meetings & calls</div>
