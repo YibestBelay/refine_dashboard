@@ -28,8 +28,7 @@ export default function Sidebar(): JSX.Element {
           justifyContent: "center",
           color: "white",
           fontWeight: 700, 
-          
-          
+
         }}
       >
         <h1>Admin Panel</h1>
