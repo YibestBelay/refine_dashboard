@@ -23,7 +23,7 @@ export default function Sidebar(): JSX.Element {
       <div
         style={{
           height: 64,
-          display: "flex",
+          display: "flex", 
           alignItems: "center",
           justifyContent: "center",
           color: "white",
